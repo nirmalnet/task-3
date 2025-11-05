@@ -16,10 +16,7 @@ background-size: cover;
 height: 100vh;
 
 }
-h1{
-    font-size: 45px;
 
-}
 
 input{
     width: 76px;
@@ -33,7 +30,7 @@ input{
 
 }
 .button:hover{
-    background-color: lightskyblue;
+    background-color: greenyellow;
     cursor: pointer;
 
 }
