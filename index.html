@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form name="calculator">
+            <div>
+            <input type="text" class="display" name="display" placeholder="0" style="width: 370px; height: 68px; background-color:rgb(230, 207, 173); color: black;">
+            </div>
+            <div>
+            <input type="button" class="button" value="AC" onclick="calculator.display.value =''"><!--All Clear Command-->
+            <input type="button" class="button" value="DE" onclick="calculator.display.value= display.value.toString().slice(0,-1)"><!--Delect Command{display.value.toString().slice(0,-1)}-->
+            <input type="button" class="button" value="00" onclick="calculator.display.value+='00'"><!--Double Zero Command-->
+            <input type="button" class="button" value="." onclick="calculator.display.value+='.'" style="background-color: rgb(145, 128, 240) ;"><!--Decimal Point Command-->    
+            </div>
+            <div>
+            <input type="button" class="button" value="1" onclick="calculator.display.value+='1'">
+            <input type="button" class="button" value="2" onclick="calculator.display.value+='2'">
+            <input type="button" class="button" value="3" onclick="calculator.display.value+='3'">
+            <input type="button" class="button" value="-" onclick="calculator.display.value+='-'" style="background-color: rgb(152, 128, 240) ;"><!--Subtraction Command-->
+            </div>
+            <div>
+            <input type="button" class="button" value="4" onclick="calculator.display.value+='4'">
+            <input type="button" class="button" value="5" onclick="calculator.display.value+='5'">
+            <input type="button" class="button" value="6" onclick="calculator.display.value+='6'">
+            <input type="button" class="button" value="+" onclick="calculator.display.value+='+'" style="background-color: rgb(175, 238, 180) ;"><!--Addition Command-->
+            </div>
+            <div>
+            <input type="button" class="button" value="7" onclick="calculator.display.value+='7'">
+            <input type="button" class="button" value="8" onclick="calculator.display.value+='8'">
+            <input type="button" class="button" value="9" onclick="calculator.display.value+='9'">
+            <input type="button" class="button" value="*" onclick="calculator.display.value+='*'" style="background-color:rgb(151, 160, 152) ;"><!--Multiplication Command-->
+            </div>
+            <div>        
+            <input type="button" class="button" value="C" onclick="calculator.display.value =''" style="background-color:rgb(76, 0, 255) ;"><!--Clear Command-->
+            <input type="button" class="button" value="0" onclick="calculator.display.value+='0'">
+            <input type="button" class="button" value="=" onclick="calculator.display.value =eval(display.value)" style="background-color: rgb(0, 4, 255);"><!--Equal Command-->
+            <input type="button" class="button" value="/" onclick="calculator.display.value+='/'" style="background-color: rgb(216, 191, 199);">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
+
+
+
+
+
+
+
+

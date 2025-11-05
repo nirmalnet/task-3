@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: 'poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0px;
+    padding: 0px; 
+background-image: url('./img2.jpg');
+text-align: center;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+height: 100vh;
+
+}
+h1{
+    font-size: 45px;
+
+}
+
+input{
+    width: 76px;
+    height: 54px;
+    font-size: 46px;
+    border-radius: 16px;
+    margin: 10px;
+    background-color: white;
+    color: black;
+    border-style: none;
+
+}
+.button:hover{
+    background-color: lightskyblue;
+    cursor: pointer;
+
+}
+.display{
+    text-align: right;
+    color: rgb(35, 189, 189);
+}
